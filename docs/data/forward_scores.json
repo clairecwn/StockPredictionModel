@@ -1,6 +1,6 @@
 {
- "generated_utc": "2026-12-04T11:01+00:00",
- "n_logged": 2638,
+ "generated_utc": "2026-12-04T21:41+00:00",
+ "n_logged": 2740,
  "n_scored": 0,
  "too_early": true,
  "note": "Rows on the same stock overlap in time, so the effective sample is smaller than n. Fewer than 30 scored rows = too early to judge."
