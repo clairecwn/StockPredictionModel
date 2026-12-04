@@ -26,7 +26,7 @@ Each choice below comes from how markets behave, and each one is tested the same
 6. **Make the bad case honest.** Bounds come from conformal prediction, which adjusts each range until it holds as often as it promises. A bad case meant to be passed 1 time in 10 was passed 9.4% of the time from 2021 to 2025.
 7. **Size the position from the risk.** The amount to put in is the largest that keeps the chance of losing more than your limit below a set level (a chance-constrained Kelly rule). In testing, losses beyond the limit happened in 2.7%, 2.5% and 1.4% of trades, against promises of 5%, 10% and 10%.
 8. **Keep only what holds up.** Thirteen experiments added new ideas one at a time. An idea was kept only if it beat the model without it, passed a Holm correction for testing many ideas at once, and still held from 2021 on. Most did not, and those results are reported below.
-9. **Keep score in public.** Every live forecast is saved before its outcome is known and checked 20 trading days (about four weeks) later.
+9. **Keep score in public.** Every live forecast is saved before its outcome is known and checked four weeks later.
 
 The app shows the same reasoning for each stock: the call, the bad case, the amount to put in, and the inputs that pushed that call most (from LightGBM's per-forecast contributions).
 
@@ -69,7 +69,7 @@ All figures are out of sample, from the models the app uses, on test years from 
 
 **How this compares with other work.** Professional investors judge stock-picking signals with the same ranking score, and about 0.05 is usually called strong (Zhang, Guo and Cao, 2020). Settle's 0.03 for direction is in the normal range for real signals, though not reliable enough to use. Gu, Kelly and Xiu (2020) show that even the best machine-learning models explain less than 1% of monthly stock returns, and Fischer and Krauss (2018) found that the edge of deep learning on S&P 500 stocks disappeared after costs from 2010 on. The volatility model, by contrast, beats the standard textbook model on the same data, as the [benchmark experiment](#experiment-the-risk-models-against-standard-benchmarks) shows.
 
-**Live record.** The app saves every forecast before its outcome is known (`docs/data/forward_log.csv`) and scores it once 20 trading days (about four weeks) have passed (`docs/data/forward_scores.json`). The record began in November 2026 and will be reported here once it holds enough events to judge.
+**Live record.** The app saves every forecast before its outcome is known (`docs/data/forward_log.csv`) and scores it once four weeks have passed (`docs/data/forward_scores.json`). The record began in November 2026 and will be reported here once it holds enough events to judge.
 
 ## Architecture
 
@@ -568,7 +568,7 @@ The app covers the S&P 500 and the Nasdaq-100 (`universe.json`) plus the hand-pi
 3. Rebuild the features with the same code that was checked against the training data (rank correlations of 0.96 to 1.00 over 1,500 past events).
 4. Predict risk, entry timing, when the low may come and position sizes with the live models, retrained on the 69 features that free data can supply.
 5. Publish `docs/data/predictions.json`, which drives the page.
-6. Log every forecast in `docs/data/forward_log.csv` and score it once its 20-trading-day outcome is known, a forward test that cannot be affected by look-ahead.
+6. Log every forecast in `docs/data/forward_log.csv` and score it once its 20-day outcome is known, a forward test that cannot be affected by look-ahead.
 
 Live prices and headlines come from a small Cloudflare Worker (`deploy/live-worker.js`), so every price-based number on the page updates through the day.
 
