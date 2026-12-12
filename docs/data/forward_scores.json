@@ -1,7 +1,32 @@
 {
- "generated_utc": "2026-12-11T11:20+00:00",
- "n_logged": 3158,
- "n_scored": 0,
+ "generated_utc": "2026-12-12T06:43+00:00",
+ "n_logged": 3275,
+ "n_scored": 8,
+ "worst_point": {
+  "n": 8,
+  "breach_rate": 0.5,
+  "promise": 0.1
+ },
+ "signal": {
+  "BUY": {
+   "n": 4,
+   "mean_ret5_pct": -16.986817782123566
+  },
+  "WAIT": {
+   "n": 4,
+   "mean_ret5_pct": -9.862974065073493
+  }
+ },
+ "warning": {
+  "warned": {
+   "n": 4,
+   "mean_worst_pct": -14.66868321000451
+  },
+  "not_warned": {
+   "n": 4,
+   "mean_worst_pct": -12.764121144337977
+  }
+ },
  "too_early": true,
  "note": "Rows on the same stock overlap in time, so the effective sample is smaller than n. Fewer than 30 scored rows = too early to judge."
 }
