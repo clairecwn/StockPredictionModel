@@ -1,32 +1,32 @@
 {
- "generated_utc": "2026-12-12T11:40+00:00",
- "n_logged": 3275,
- "n_scored": 8,
+ "generated_utc": "2026-12-15T10:58+00:00",
+ "n_logged": 3394,
+ "n_scored": 388,
  "worst_point": {
-  "n": 8,
-  "breach_rate": 0.5,
+  "n": 388,
+  "breach_rate": 0.30927835051546393,
   "promise": 0.1
  },
  "signal": {
   "BUY": {
-   "n": 4,
-   "mean_ret5_pct": -16.986817782123566
+   "n": 62,
+   "mean_ret5_pct": -2.8075021945423293
   },
   "WAIT": {
-   "n": 4,
-   "mean_ret5_pct": -9.862974065073493
+   "n": 320,
+   "mean_ret5_pct": -2.760597902890082
   }
  },
  "warning": {
   "warned": {
-   "n": 4,
-   "mean_worst_pct": -14.66868321000451
+   "n": 84,
+   "mean_worst_pct": -11.357031308301517
   },
   "not_warned": {
-   "n": 4,
-   "mean_worst_pct": -12.764121144337977
+   "n": 304,
+   "mean_worst_pct": -6.722871761365912
   }
  },
- "too_early": true,
+ "too_early": false,
  "note": "Rows on the same stock overlap in time, so the effective sample is smaller than n. Fewer than 30 scored rows = too early to judge."
 }
