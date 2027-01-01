@@ -1,30 +1,30 @@
 {
- "generated_utc": "2026-12-31T22:03+00:00",
+ "generated_utc": "2027-01-01T02:18+00:00",
  "n_logged": 4797,
- "n_scored": 2618,
+ "n_scored": 2516,
  "worst_point": {
-  "n": 2618,
-  "breach_rate": 0.23529411764705882,
+  "n": 2516,
+  "breach_rate": 0.23251192368839427,
   "promise": 0.1
  },
  "signal": {
   "BUY": {
-   "n": 616,
-   "mean_ret5_pct": 1.268630388416342
+   "n": 565,
+   "mean_ret5_pct": 1.8185980274951612
   },
   "WAIT": {
-   "n": 1877,
-   "mean_ret5_pct": 0.9772955438691127
+   "n": 1845,
+   "mean_ret5_pct": 1.0678842665482002
   }
  },
  "warning": {
   "warned": {
-   "n": 643,
-   "mean_worst_pct": -7.593915380035475
+   "n": 616,
+   "mean_worst_pct": -7.3408794837744855
   },
   "not_warned": {
-   "n": 1975,
-   "mean_worst_pct": -5.799159075243679
+   "n": 1900,
+   "mean_worst_pct": -5.780253385284709
   }
  },
  "too_early": false,
