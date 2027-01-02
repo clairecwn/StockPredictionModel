@@ -1,5 +1,5 @@
 {
- "generated_utc": "2027-01-01T22:20+00:00",
+ "generated_utc": "2027-01-02T02:24+00:00",
  "n_logged": 4797,
  "n_scored": 2618,
  "worst_point": {
@@ -14,7 +14,7 @@
   },
   "WAIT": {
    "n": 1877,
-   "mean_ret5_pct": 0.9772955301265195
+   "mean_ret5_pct": 0.9772955227424367
   }
  },
  "warning": {
@@ -24,7 +24,7 @@
   },
   "not_warned": {
    "n": 1975,
-   "mean_worst_pct": -5.799159065535872
+   "mean_worst_pct": -5.799159062147097
   }
  },
  "too_early": false,
